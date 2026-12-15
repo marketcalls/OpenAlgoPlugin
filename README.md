@@ -118,3 +118,9 @@ This plugin is for education, research, and analysis. Market data comes from the
 connected OpenAlgo broker feed. The maintainers do not guarantee accuracy,
 completeness, timeliness, or suitability for trading decisions. Verify data from
 official broker/exchange sources before using it.
+
+## Openflare Technologies Ecosystem
+
+This project is part of the **Openflare Technologies Ecosystem**, created by **Rajandran R** and developed and maintained by **Openflare Technologies**.
+
+Website: [openflare.in](https://openflare.in)
